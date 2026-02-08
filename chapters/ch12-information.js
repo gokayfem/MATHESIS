@@ -551,7 +551,7 @@ const quiz1 = {
     id: 'ch12-q1',
     type: 'multiple-choice',
     title: 'What Is Information?',
-    prompt: '<p>According to Shannon\\'s framework, information is fundamentally...</p>',
+    prompt: '<p>According to Shannon\'s framework, information is fundamentally...</p>',
     options: [
       {
         label: 'The reduction of uncertainty',
@@ -574,9 +574,9 @@ const quiz1 = {
         feedback: 'Information theory does not distinguish true from false. It measures surprise, not truth.'
       }
     ],
-    successMsg: 'Correct! Shannon\\'s key insight: information = reduction of uncertainty. A message that tells you something unexpected carries more information than one that confirms what you already knew.',
+    successMsg: 'Correct! Shannon\'s key insight: information = reduction of uncertainty. A message that tells you something unexpected carries more information than one that confirms what you already knew.',
     hints: [
-      'Shannon\\'s theory deliberately ignores meaning, truth, and importance.',
+      'Shannon\'s theory deliberately ignores meaning, truth, and importance.',
       'Think about what changes when you receive a message — your uncertainty about the world.'
     ]
   }
@@ -665,12 +665,12 @@ const quiz4 = {
     prompt: '<p>Match each concept to its description:</p>',
     targetLabel: 'Correct description',
     items: [
-      { id: 'landauer', label: 'Landauer\\'s principle', correct: 'erase-heat' },
+      { id: 'landauer', label: 'Landauer\'s principle', correct: 'erase-heat' },
       { id: 'capacity', label: 'Channel capacity', correct: 'max-rate' },
       { id: 'compression', label: 'Data compression limit', correct: 'entropy-floor' },
       { id: 'bit', label: 'One bit', correct: 'coin-flip' }
     ],
-    successMsg: 'Correct! Landauer\\'s principle: erasing a bit generates heat (kT ln 2). Channel capacity: max reliable transmission rate. Compression limit: entropy is the floor. One bit: information from a fair coin flip.',
+    successMsg: 'Correct! Landauer\'s principle: erasing a bit generates heat (kT ln 2). Channel capacity: max reliable transmission rate. Compression limit: entropy is the floor. One bit: information from a fair coin flip.',
     failMsg: 'Review: Landauer connects erasure to heat, channel capacity is the maximum reliable rate, entropy sets the compression floor, and one bit is one binary decision.'
   }
 }

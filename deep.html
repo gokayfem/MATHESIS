@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MATHESIS DEEP — The Rigorous Foundations</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style-deep.css">
+</head>
+<body>
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <nav class="nav-bar" id="nav-bar">
+    <span class="nav-logo" id="nav-logo">MATHESIS DEEP</span>
+    <span class="nav-chapter" id="nav-chapter">1 / 28</span>
+    <div class="nav-arrows">
+      <button id="nav-prev" aria-label="Previous chapter">&#8592;</button>
+      <button id="nav-next" aria-label="Next chapter">&#8594;</button>
+    </div>
+  </nav>
+
+  <main id="main" class="app-container"></main>
+
+  <template id="landing-template">
+    <div class="landing">
+      <canvas class="landing-canvas"></canvas>
+      <div class="landing-content">
+        <h1 class="display-title">Mathesis Deep</h1>
+        <p class="display-subtitle">The Rigorous Foundations</p>
+        <div class="landing-buttons">
+          <button class="begin-btn" onclick="location.hash='d01'">Begin the Descent</button>
+          <a class="back-link" href="index.html">&#8592; Back to MATHESIS</a>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script type="module" src="js/app-deep.js?v=2"></script>
+</body>
+</html>

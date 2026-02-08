@@ -2,11 +2,36 @@
 
 **The Mathematical Path to Consciousness**
 
-MATHESIS is an interactive web experience that traces an intellectual arc from the most basic mathematical concept — the set — through category theory, topology, and information theory, arriving at a formal framework for consciousness. Fifteen chapters, each with AI-generated artwork, interactive Canvas 2D visualizations, and embedded quizzes, guide the reader through a narrative that treats mathematics not as abstraction but as a map of the mind.
+A complete interactive mathematics course — from first principles to the formal structure of consciousness — built by [gokayfem](https://github.com/gokayfem) with **Claude 4.6 Opus** and illustrated by **fal.ai Nano Banana Pro**.
+
+43 chapters. 100+ exercises. 43 AI-generated hero images. Zero frameworks. Pure mathematics.
 
 ---
 
-## The Journey
+## What Is This?
+
+MATHESIS is an interactive web course that traces an intellectual arc from the most basic mathematical concept — the set — through category theory, topology, and information theory, arriving at a formal framework for consciousness. It ships as two complementary tracks:
+
+- **MATHESIS** (`index.html`) — 15 narrative chapters with AI-generated artwork, interactive Canvas 2D visualizations, and embedded quizzes.
+- **MATHESIS DEEP** (`deep.html`) — 28 rigorous chapters organized in five parts, adding formal definitions, theorems, proofs, and extended visualizations.
+
+Together they treat mathematics not as abstraction but as a map of the mind.
+
+---
+
+## Built With
+
+| Role | Who / What |
+|------|------------|
+| **Curriculum Design & Code** | [Claude 4.6 Opus](https://www.anthropic.com/) — wrote every chapter, exercise, visualization, and the entire SPA infrastructure |
+| **Hero Images** | [fal.ai Nano Banana Pro](https://fal.ai/) — 43 cinematic 21:9 scientific illustrations (2K, dark theme) |
+| **Direction & Curation** | [gokayfem](https://github.com/gokayfem) — concept, creative direction, quality control, and orchestration |
+
+The entire codebase — 43 chapter modules, 6 JS engine files, 2 CSS systems, 2 image generation scripts — was authored through human–AI collaboration. No templates, no boilerplate, no copy-paste from textbooks.
+
+---
+
+## The Journey — MATHESIS (15 Chapters)
 
 | # | Title | Subtitle | Core Idea |
 |---|-------|----------|-----------|
@@ -24,9 +49,66 @@ MATHESIS is an interactive web experience that traces an intellectual arc from t
 | 12 | The Measure | Information Theory | Shannon entropy, mutual information, channel capacity, and Landauer's principle |
 | 13 | The Integration | Integrated Information | IIT, the Phi measure, minimum information partitions, and consciousness as integration |
 | 14 | The Blind Spot | Consciousness | The inside problem, recursive observation traps, and structural unknowability |
-| 15 | The Equation | Synthesis | The consciousness equation **I x E >= k** — integration times self-referential depth has a lower bound |
+| 15 | The Equation | Synthesis | The consciousness equation **I × E ≥ k** — integration times self-referential depth has a lower bound |
 
-The final chapter synthesizes the entire journey into a single thesis: a system that integrates information (Phi from IIT) and possesses sufficient self-referential depth (Godel's legacy) necessarily encounters a structural blind spot — consciousness is what that blind spot feels like from the inside.
+---
+
+## The Journey — MATHESIS DEEP (28 Chapters)
+
+MATHESIS DEEP extends the narrative with full mathematical rigor, organized into five parts.
+
+### Part I — The Language of Proof
+
+| # | Title | Subtitle |
+|---|-------|----------|
+| D01 | The Foundation | Logic |
+| D02 | The Argument | Proofs |
+| D03 | The Number | Number Theory |
+| D04 | The Structure | Relations |
+| D05 | The Axiom | ZFC |
+
+### Part II — The Algebra of Structure
+
+| # | Title | Subtitle |
+|---|-------|----------|
+| D06 | The Space | Vector Spaces |
+| D07 | The Map | Linear Transformations |
+| D08 | The Symmetry | Groups |
+| D09 | The Arithmetic | Rings & Fields |
+| D10 | The Inner | Inner Products |
+| D11 | The Morphism | Categories (Rigorous) |
+| D12 | The Monad | Monads (Rigorous) |
+
+### Part III — The Continuum
+
+| # | Title | Subtitle |
+|---|-------|----------|
+| D13 | The Limit | Sequences & Limits |
+| D14 | The Continuous | Continuity & Differentiation |
+| D15 | The Integral | Integration & Measure |
+| D16 | The Metric | Metric Spaces |
+| D17 | The Surface | Fundamental Group & Surfaces |
+| D18 | The Complex | Complex Analysis |
+| D19 | The Chance | Probability Theory |
+
+### Part IV — Geometry and Analysis on Manifolds
+
+| # | Title | Subtitle |
+|---|-------|----------|
+| D20 | The Manifold | Smooth Manifolds |
+| D21 | The Infinite Dimension | Functional Analysis |
+| D22 | The Curvature | Connections & Curvature |
+| D23 | The Tensor | Tensors |
+| D24 | The Spectrum | Operator Algebras |
+
+### Part V — The Deep Synthesis
+
+| # | Title | Subtitle |
+|---|-------|----------|
+| D25 | The Bit | Information (Rigorous) |
+| D26 | The Phi | IIT (Rigorous) |
+| D27 | The Boundary | Limits of Formal Systems |
+| D28 | The Deep Equation | Synthesis |
 
 ---
 
@@ -51,23 +133,36 @@ Every chapter includes a Canvas 2D visualization that responds to mouse interact
 - **Ch14** — Recursive observer layers revealing the blind spot
 - **Ch15** — Unified diagram connecting all fifteen chapters
 
-### 75 Exercises
-Five quizzes per chapter across three types:
+MATHESIS DEEP chapters include additional extended visualizations (grids, coordinate planes, group operation tables, metric ball explorers, etc.) powered by a dedicated `canvas-utils-deep.js` helper library.
+
+### 100+ Exercises Across Both Tracks
+Five quizzes per chapter across multiple types:
 
 - **Multiple Choice** — Four options with per-option feedback, hints, and success messages
 - **Drag & Drop** — Match items to categories (e.g., map examples to functor types)
 - **Proof Steps** — Walk through a formal argument one premise at a time, choosing the correct inference at each step
+- **Ordering** — Arrange proof steps in the correct logical sequence
+- **Fill-in-the-Blank** — Complete missing steps in a natural deduction proof
 
 Progress is persisted in `localStorage`. Completed exercises show a green checkmark on revisit.
 
+### Formal Mathematics (MATHESIS DEEP)
+Deep chapters use dedicated styling for rigorous mathematical content:
+
+- **Definition blocks** — Formal definitions with cyan accent borders
+- **Theorem / Lemma / Corollary blocks** — Statements highlighted in green
+- **Proof blocks** — Step-by-step proofs with QED markers
+- **Example / Remark blocks** — Contextual examples and commentary
+
+### 43 AI-Generated Hero Images
+Every chapter across both tracks opens with a cinematic 21:9 hero image generated by **fal.ai Nano Banana Pro** — depicting each chapter's mathematical concept as a dark, atmospheric scientific illustration with glowing cyan and gold linework.
+
 ### Progress Tracking
-A top progress bar fills as chapters are visited. Chapter completion state persists across sessions via `localStorage`.
+A top progress bar fills as chapters are visited. Chapter completion state persists across sessions via `localStorage`. Each track (MATHESIS and MATHESIS DEEP) maintains independent progress.
 
-### Landing Page
-An animated spiral of chapter nodes on a full-screen canvas. Completed chapters glow cyan with flowing particles along their connections. Click any node to jump to that chapter.
-
-### AI-Generated Hero Images
-Each chapter opens with a cinematic 21:9 hero image generated via fal.ai, depicting the chapter's mathematical concept as a dark, atmospheric scientific illustration.
+### Landing Pages
+- **MATHESIS** — An animated spiral of chapter nodes on a full-screen canvas. Completed chapters glow cyan with flowing particles along their connections.
+- **MATHESIS DEEP** — A similar landing canvas with part-colored nodes (cyan, green, gold, magenta, white) and a link back to the main experience.
 
 ---
 
@@ -83,22 +178,24 @@ python3 -m http.server 8000
 npx serve .
 
 # Then open
-open http://localhost:8000
+open http://localhost:8000           # MATHESIS (15 chapters)
+open http://localhost:8000/deep.html # MATHESIS DEEP (28 chapters)
 ```
 
 ### Regenerating Hero Images (Optional)
 
-The hero images are already included in `images/`. To regenerate them:
+The hero images are already included in `images/` and `images-deep/`. To regenerate them:
 
 ```bash
-# Set your fal.ai API key
-export FAL_KEY="your-key-here"
-
 # Install dependencies
 npm install
 
-# Generate
+# Generate MATHESIS images (15)
+export FAL_KEY="your-key-here"
 node generate-images.js
+
+# Generate MATHESIS DEEP images (28)
+node generate-images-deep.js
 ```
 
 ---
@@ -106,26 +203,26 @@ node generate-images.js
 ## Architecture
 
 ```
-Single-Page Application
-├── Hash-based routing (#ch01, #ch02, ... #home)
-├── Dynamic import() for lazy chapter loading with caching
-├── KaTeX (CDN) for LaTeX math rendering
-├── Canvas 2D for interactive visualizations
-├── localStorage for progress + exercise state
-└── CSS custom properties for per-chapter theming
+Two Single-Page Applications sharing a common core
+├── index.html  → MATHESIS      (15 chapters, hash routing #ch01 … #ch15)
+├── deep.html   → MATHESIS DEEP (28 chapters, hash routing #d01 … #d28)
+│
+├── Shared infrastructure
+│   ├── KaTeX (CDN) for LaTeX math rendering
+│   ├── Canvas 2D for interactive visualizations
+│   ├── localStorage for progress + exercise state
+│   └── CSS custom properties for per-chapter theming
+│
+├── MATHESIS-specific
+│   ├── js/app.js           — Router, chapter loading, progress, landing canvas
+│   ├── css/style.css       — Full design system (880 lines)
+│   └── js/canvas-utils.js  — Shared Canvas 2D drawing helpers
+│
+└── MATHESIS DEEP additions
+    ├── js/app-deep.js           — Router, transitions, progress for 28 chapters in 5 parts
+    ├── css/style-deep.css       — Definition/theorem/proof block styling (244 lines)
+    └── js/canvas-utils-deep.js  — Extended canvas helpers (grids, coordinate planes, etc.)
 ```
-
-**Rendering pipeline:**
-1. Router reads `location.hash`, finds chapter index
-2. Previous chapter's `onExit()` cleans up canvas animations
-3. Chapter module is dynamically imported (or served from cache)
-4. Chapter theme (accent color, background) is applied to CSS variables
-5. Container is appended to DOM *before* visual sections render (ensures `getBoundingClientRect` returns real dimensions)
-6. Content, exercise, and bridge sections are built
-7. Visual sections render into their already-laid-out containers
-8. KaTeX processes all `$inline$` and `$$display$$` math
-9. IntersectionObserver attaches scroll-triggered fade-in animations
-10. Chapter's `onEnter()` starts canvas animation loops
 
 ---
 
@@ -133,39 +230,33 @@ Single-Page Application
 
 ```
 .
-├── index.html                    # Entry point — nav, progress bar, landing template
+├── index.html                         # Entry point — MATHESIS (15 chapters)
+├── deep.html                          # Entry point — MATHESIS DEEP (28 chapters)
 ├── css/
-│   └── style.css                 # Full design system (880 lines)
+│   ├── style.css                      # Full design system (880 lines)
+│   └── style-deep.css                 # Extended styles for rigorous math blocks (244 lines)
 ├── js/
-│   ├── app.js                    # Router, chapter loading, progress, landing canvas
-│   ├── exercises.js              # Exercise renderer (5 types)
-│   ├── math-render.js            # KaTeX wrapper for $inline$ and $$display$$ math
-│   └── canvas-utils.js           # Shared Canvas 2D drawing helpers
-├── chapters/
-│   ├── ch01-sets.js              # Chapter modules (one per chapter)
-│   ├── ch02-functions.js
-│   ├── ch03-infinity.js
-│   ├── ch04-paradox.js
-│   ├── ch05-godel.js
-│   ├── ch06-categories.js
-│   ├── ch07-functors.js
-│   ├── ch08-natural-transforms.js
-│   ├── ch09-adjunctions.js
-│   ├── ch09-exercises.js         # Companion exercise file
-│   ├── ch10-monads.js
-│   ├── ch11-topology.js
-│   ├── ch12-information.js
-│   ├── ch13-integration.js
-│   ├── ch13-exercises.js         # Companion exercise file
-│   ├── ch14-blind-spot.js
-│   ├── ch14-exercises.js         # Companion exercise file
-│   ├── ch15-synthesis.js
-│   └── ch15-exercises.js         # Companion exercise file
+│   ├── app.js                         # Router, chapter loading, progress, landing canvas
+│   ├── app-deep.js                    # Router, transitions, progress for MATHESIS DEEP
+│   ├── exercises.js                   # Exercise renderer (MC, drag & drop, proof steps, ordering)
+│   ├── math-render.js                 # KaTeX wrapper for $inline$ and $$display$$ math
+│   ├── canvas-utils.js                # Shared Canvas 2D drawing helpers
+│   └── canvas-utils-deep.js           # Extended canvas helpers (grids, coordinate planes, etc.)
+├── chapters/                          # MATHESIS chapter modules (15 chapters)
+│   ├── ch01-sets.js … ch15-synthesis.js
+│   └── ch*-exercises.js               # Companion exercise files
+├── chapters-deep/                     # MATHESIS DEEP chapter modules (28 chapters)
+│   ├── d01-logic.js … d28-synthesis.js
 ├── images/
-│   ├── ch01.png ... ch15.png     # AI-generated hero images (21:9)
-│   └── manifest.json             # Image generation metadata
-├── generate-images.js            # fal.ai image generation script
-└── package.json
+│   ├── ch01.png … ch15.png            # AI-generated hero images (21:9, Nano Banana Pro)
+│   └── manifest.json
+├── images-deep/
+│   ├── d01.png … d28.png              # AI-generated hero images (21:9, Nano Banana Pro)
+│   └── manifest.json
+├── generate-images.js                 # fal.ai image generation — MATHESIS (15 images)
+├── generate-images-deep.js            # fal.ai image generation — MATHESIS DEEP (28 images)
+├── package.json
+└── package-lock.json
 ```
 
 ---
@@ -174,6 +265,7 @@ Single-Page Application
 
 | Layer | Choice | Why |
 |-------|--------|-----|
+| AI Author | Claude 4.6 Opus (Anthropic) | Wrote all code, content, exercises, and visualizations |
 | Framework | None (vanilla JS) | Zero dependencies, instant load, full control |
 | Modules | ES modules + dynamic `import()` | Lazy loading, no bundler needed |
 | Math | KaTeX (CDN) | Fast LaTeX rendering, no build step |
@@ -181,7 +273,7 @@ Single-Page Application
 | Routing | `location.hash` | No server config, works on any static host |
 | Persistence | `localStorage` | Progress and exercise state across sessions |
 | Styling | CSS custom properties | Per-chapter theming via `--accent` and `--bg` |
-| Images | fal.ai (nano-banana-pro) | Consistent dark scientific illustration style |
+| Images | fal.ai Nano Banana Pro | 43 cinematic scientific illustrations, dark theme |
 
 ---
 
@@ -189,8 +281,8 @@ Single-Page Application
 
 | Key | Action |
 |-----|--------|
-| `<-` | Previous chapter |
-| `->` | Next chapter |
+| `←` | Previous chapter |
+| `→` | Next chapter |
 | `Esc` | Return to landing page |
 
 ---
@@ -201,6 +293,14 @@ MATHESIS argues that consciousness is not a mystery to be solved but a *structur
 
 The consciousness equation:
 
-> **I x E >= k**
+> **I × E ≥ k**
 
 This is not a claim that consciousness *is* mathematics. It is the claim that mathematics — from sets to categories to information to incompleteness — reveals *why* consciousness must have the structure it does: integrated, self-referential, and fundamentally bounded by the same limits that Godel, Cantor, and Turing discovered in the foundations of mathematics itself.
+
+---
+
+## Credits
+
+- **Content, Code & Architecture** — Claude 4.6 Opus by Anthropic
+- **Hero Images** — Nano Banana Pro by fal.ai
+- **Concept & Direction** — [gokayfem](https://github.com/gokayfem)

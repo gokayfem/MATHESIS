@@ -466,7 +466,7 @@ const quiz1 = {
       {
         label: 'Prove that arithmetic is incomplete',
         correct: true,
-        feedback: 'Hilbert wanted to prove completeness. Incompleteness was Gödel's devastating discovery.'
+        feedback: 'Hilbert wanted to prove completeness. Incompleteness was Gödel\u2019s devastating discovery.'
       },
       {
         label: 'Prove that arithmetic is consistent (free of contradictions)',
@@ -487,7 +487,7 @@ const quiz1 = {
     successMsg: 'Correct! Hilbert sought completeness, consistency, and decidability. Gödel showed the first is impossible for sufficiently powerful systems.',
     hints: [
       'Hilbert believed all mathematical truths could be derived from axioms.',
-      'Gödel's theorems were a direct blow to Hilbert's optimism.'
+      'Gödel\u2019s theorems were a direct blow to Hilbert\u2019s optimism.'
     ]
   }
 }
@@ -594,7 +594,7 @@ const quiz4 = {
       {
         label: 'Arithmetic itself is inconsistent',
         correct: false,
-        feedback: 'Gödel's theorem assumes consistency and derives a consequence of it.'
+        feedback: 'Gödel\u2019s theorem assumes consistency and derives a consequence of it.'
       },
       {
         label: 'Every true statement about arithmetic is provable in ZFC',

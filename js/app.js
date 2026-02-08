@@ -116,7 +116,7 @@ async function showChapter(idx) {
     mod = moduleCache[chapter.file]
   } else {
     try {
-      const imported = await import(`../chapters/${chapter.file}.js`)
+      const imported = await import(`../chapters/${chapter.file}.js?v=${Date.now()}`)
       mod = imported.default
       moduleCache[chapter.file] = mod
     } catch (err) {
@@ -136,7 +136,12 @@ async function showChapter(idx) {
     }
   }
 
-  renderChapter(mod, idx)
+  try {
+    renderChapter(mod, idx)
+  } catch (err) {
+    console.error(`Error rendering chapter ${chapter.id}:`, err)
+    main.innerHTML = `<div class="chapter-container"><h1>Error rendering chapter</h1><p>${err.message}</p><p><a href="#home">Return home</a></p></div>`
+  }
 
   navBar.classList.add('visible')
   navChapterEl.textContent = `${idx + 1} / ${CHAPTERS.length}`
@@ -146,7 +151,7 @@ async function showChapter(idx) {
   main.style.opacity = '1'
 
   if (mod.onEnter) {
-    mod.onEnter({ main, chapter: mod })
+    try { mod.onEnter({ main, chapter: mod }) } catch (e) { console.error('onEnter error:', e) }
   }
 
   saveChapterProgress(chapter.id)
