@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Symmetry',
   subtitle: 'Groups',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d08.png',
+  heroImage: 'images-deep/d08.png',
 
   sections: [
     {

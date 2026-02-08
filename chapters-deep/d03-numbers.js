@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Number',
   subtitle: 'Number Theory',
   theme: { accent: '#00f0ff', bg: '#050510' },
-  heroImage: '../images-deep/d03.png',
+  heroImage: 'images-deep/d03.png',
   sections: [
     {
       type: 'content',

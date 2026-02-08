@@ -18,7 +18,7 @@ const chapter = {
   title: 'The Manifold',
   subtitle: 'Smooth Manifolds',
   theme: { accent: '#ff66aa', bg: '#050510' },
-  heroImage: '../images-deep/d20.png',
+  heroImage: 'images-deep/d20.png',
   sections: [
     // ========================================================================
     // 1. Topological Manifolds

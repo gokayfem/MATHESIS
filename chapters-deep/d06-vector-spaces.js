@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Space',
   subtitle: 'Vector Spaces',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d06.png',
+  heroImage: 'images-deep/d06.png',
   sections: [
     // Introduction
     {

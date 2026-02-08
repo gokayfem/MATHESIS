@@ -729,7 +729,7 @@ const chapter = {
     accent: '#ffffff',
     bg: '#050505'
   },
-  heroImage: '../images/ch15.png',
+  heroImage: 'images/ch15.png',
   sections: [
     journeySection,
     quiz1,

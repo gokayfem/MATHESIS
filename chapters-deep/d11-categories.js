@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Morphism',
   subtitle: 'Categories (Rigorous)',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d11.png',
+  heroImage: 'images-deep/d11.png',
 
   sections: [
     {

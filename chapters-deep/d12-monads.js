@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Monad',
   subtitle: 'Monads (Rigorous)',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d12.png',
+  heroImage: 'images-deep/d12.png',
   sections: [
     {
       id: 'd12-intro',

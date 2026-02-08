@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Curvature',
   subtitle: 'Connections & Curvature',
   theme: { accent: '#ff66aa', bg: '#050510' },
-  heroImage: '../images-deep/d22.png',
+  heroImage: 'images-deep/d22.png',
   sections: [
     {
       id: 'd22-intro',

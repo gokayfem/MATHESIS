@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Inner',
   subtitle: 'Inner Products',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d10.png',
+  heroImage: 'images-deep/d10.png',
 
   sections: [
     {

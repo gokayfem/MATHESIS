@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Spectrum',
   subtitle: 'Operator Algebras',
   theme: { accent: '#ff66aa', bg: '#050510' },
-  heroImage: '../images-deep/d24.png',
+  heroImage: 'images-deep/d24.png',
 
   sections: [
     {

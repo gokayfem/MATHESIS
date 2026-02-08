@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Chance',
   subtitle: 'Probability Theory',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d19.png',
+  heroImage: 'images-deep/d19.png',
   sections: [
     {
       id: 'intro',

@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Boundary',
   subtitle: 'Limits of Formal Systems',
   theme: { accent: '#aa88ff', bg: '#050510' },
-  heroImage: '../images-deep/d27.png',
+  heroImage: 'images-deep/d27.png',
 
   sections: [
     {

@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Arithmetic',
   subtitle: 'Rings & Fields',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d09.png',
+  heroImage: 'images-deep/d09.png',
 
   sections: [
     {

@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Axiom',
   subtitle: 'ZFC Set Theory',
   theme: { accent: '#00f0ff', bg: '#050510' },
-  heroImage: '../images-deep/d05.png',
+  heroImage: 'images-deep/d05.png',
 
   sections: [
     {

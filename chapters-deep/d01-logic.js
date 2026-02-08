@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Foundation',
   subtitle: 'Logic',
   theme: { accent: '#00f0ff', bg: '#050510' },
-  heroImage: '../images-deep/d01.png',
+  heroImage: 'images-deep/d01.png',
   sections: [
     {
       type: 'content',

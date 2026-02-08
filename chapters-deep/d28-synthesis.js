@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Deep Equation',
   subtitle: 'Synthesis',
   theme: { accent: '#aa88ff', bg: '#050510' },
-  heroImage: '../images-deep/d28.png',
+  heroImage: 'images-deep/d28.png',
 
   sections: [
     {

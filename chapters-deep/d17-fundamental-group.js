@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Surface',
   subtitle: 'Fundamental Group & Surfaces',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d17.png',
+  heroImage: 'images-deep/d17.png',
 
   sections: [
     {

@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Structure',
   subtitle: 'Relations',
   theme: { accent: '#00f0ff', bg: '#050510' },
-  heroImage: '../images-deep/d04.png',
+  heroImage: 'images-deep/d04.png',
 
   sections: [
     {

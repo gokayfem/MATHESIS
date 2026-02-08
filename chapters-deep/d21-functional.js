@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Infinite Dimension',
   subtitle: 'Functional Analysis',
   theme: { accent: '#ff66aa', bg: '#050510' },
-  heroImage: '../images-deep/d21.png',
+  heroImage: 'images-deep/d21.png',
 
   sections: [
     {

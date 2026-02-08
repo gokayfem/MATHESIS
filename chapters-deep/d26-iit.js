@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Phi',
   subtitle: 'IIT (Rigorous)',
   theme: { accent: '#aa88ff', bg: '#050510' },
-  heroImage: '../images-deep/d26.png',
+  heroImage: 'images-deep/d26.png',
 
   sections: [
     {

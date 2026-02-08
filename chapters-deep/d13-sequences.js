@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Limit',
   subtitle: 'Sequences & Limits',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d13.png',
+  heroImage: 'images-deep/d13.png',
   sections: [
     // ========== INTRODUCTION ==========
     {

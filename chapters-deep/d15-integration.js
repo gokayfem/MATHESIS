@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Integral',
   subtitle: 'Integration & Measure',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d15.png',
+  heroImage: 'images-deep/d15.png',
   sections: [
     {
       id: 'd15-intro',

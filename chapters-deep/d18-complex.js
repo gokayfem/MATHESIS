@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Complex',
   subtitle: 'Complex Analysis',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d18.png',
+  heroImage: 'images-deep/d18.png',
   sections: [
     {
       id: 'd18-intro',

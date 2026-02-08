@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Continuous',
   subtitle: 'Continuity & Differentiation',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d14.png',
+  heroImage: 'images-deep/d14.png',
 
   sections: [
     {

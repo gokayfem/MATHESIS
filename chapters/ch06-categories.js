@@ -476,7 +476,7 @@ const chapter = {
     accent: ACCENT,
     bg: BG
   },
-  heroImage: '../images/ch06.png',
+  heroImage: 'images/ch06.png',
   sections: [
     // --- Section 1: Introduction ---
     {

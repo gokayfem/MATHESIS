@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Bit',
   subtitle: 'Information (Rigorous)',
   theme: { accent: '#aa88ff', bg: '#050510' },
-  heroImage: '../images-deep/d25.png',
+  heroImage: 'images-deep/d25.png',
   sections: [
     {
       id: 'd25-intro',

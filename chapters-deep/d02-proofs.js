@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Argument',
   subtitle: 'Proofs',
   theme: { accent: '#00f0ff', bg: '#050510' },
-  heroImage: '../images-deep/d02.png',
+  heroImage: 'images-deep/d02.png',
   sections: [
     {
       id: 'intro',

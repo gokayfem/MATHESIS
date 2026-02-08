@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Metric',
   subtitle: 'Metric Spaces',
   theme: { accent: '#ffaa00', bg: '#050510' },
-  heroImage: '../images-deep/d16.png',
+  heroImage: 'images-deep/d16.png',
 
   sections: [
     {

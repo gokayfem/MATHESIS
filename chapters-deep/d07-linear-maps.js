@@ -310,7 +310,7 @@ const chapter = {
   title: 'The Map',
   subtitle: 'Linear Transformations',
   theme: { accent: '#00ff88', bg: '#050510' },
-  heroImage: '../images-deep/d07.png',
+  heroImage: 'images-deep/d07.png',
 
   sections: [
     {

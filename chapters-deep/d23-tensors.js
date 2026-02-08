@@ -7,7 +7,7 @@ const chapter = {
   title: 'The Tensor',
   subtitle: 'Tensors',
   theme: { accent: '#ff66aa', bg: '#050510' },
-  heroImage: '../images-deep/d23.png',
+  heroImage: 'images-deep/d23.png',
   sections: [
     // ========================================
     // 1. Introduction
